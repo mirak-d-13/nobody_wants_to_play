@@ -1,0 +1,7 @@
+.env
+bot.session
+# Игнорировать папки и файлы IDE
+*.iml
+*.idea/
+*.DS_Store
+
