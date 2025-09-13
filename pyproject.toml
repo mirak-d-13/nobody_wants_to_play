@@ -1,18 +1,15 @@
-[project]
+[tool.poetry]
 name = "nobody-wants-to-play"
 version = "0.1.0"
-description = ""
-authors = [
-    {name = "kchagarov",email = "chagarov.karim.dev@gmail.com"}
-]
+description = "Telegram bot for mentioning all group members"
+authors = ["trbl <trbl@example.com>"]
 readme = "README.md"
-requires-python = ">=3.11"
-dependencies = [
-    "dotenv (>=0.9.9,<0.10.0)",
-    "telethon (>=1.41.2,<2.0.0)"
-]
 
+[tool.poetry.dependencies]
+python = ">=3.11,<3.14"
+telethon = "^1.41.2"
+python-dotenv = "^1.0.0"
 
 [build-system]
-requires = ["poetry-core>=2.0.0,<3.0.0"]
+requires = ["poetry-core>=1.0.0"]
 build-backend = "poetry.core.masonry.api"
